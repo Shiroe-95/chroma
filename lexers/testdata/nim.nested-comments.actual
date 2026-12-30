@@ -1,0 +1,5 @@
+#[ outer #[ inner ]# still a comment ]#
+let x = 1
+##[ Doc #[ not ]# ##[ nested ]## end
+]##
+echo x

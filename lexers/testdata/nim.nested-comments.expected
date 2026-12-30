@@ -1,0 +1,18 @@
+[
+  {"type":"CommentMultiline","value":"#[ outer #[ inner ]# still a comment ]#"},
+  {"type":"Text","value":"\n"},
+  {"type":"Keyword","value":"let"},
+  {"type":"Text","value":" "},
+  {"type":"Name","value":"x"},
+  {"type":"Text","value":" "},
+  {"type":"Operator","value":"="},
+  {"type":"Text","value":" "},
+  {"type":"LiteralNumberInteger","value":"1"},
+  {"type":"Text","value":"\n"},
+  {"type":"LiteralStringDoc","value":"##[ Doc #[ not ]# ##[ nested ]## end\n]##"},
+  {"type":"Text","value":"\n"},
+  {"type":"Name","value":"echo"},
+  {"type":"Text","value":" "},
+  {"type":"Name","value":"x"},
+  {"type":"Text","value":"\n"}
+]
